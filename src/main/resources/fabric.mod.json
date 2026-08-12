@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "playtime",
+	"version": "${version}",
+	"name": "Playtime Tracker",
+	"description": "Tracks how long you play: active time, AFK time, menu time, and a per-world breakdown.",
+	"authors": [
+		"Bogdan"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/playtime/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.bogdan.playtime.PlaytimeClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
